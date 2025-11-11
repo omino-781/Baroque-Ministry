@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ministry | Baroque Ministry</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+   <header>
+    <nav class="navbar">
+        <div class="logo-section">
+            <img src="images/logo.png" alt="Baroque Ministry Logo">
+            <div class="logo-text">
+                <h1>Baroque Ministry</h1>
+                <p class="motto">Proclaiming Hope, Preparing Hearts For The Second Advent</p>
+            </div>
+        </div>
+       <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="events.html">Events</a></li>
+    <li><a href="ministry.html"class="active">Ministry</a></li>
+    <li><a href="contacts.html">Contacts</a></li>
+
+</ul>
+
+<!-- Hamburger menu for mobile -->
+<div class="menu-toggle" id="menu-toggle">
+    ☰
+</div>
+    </nav>
+</header>
+
+    <!-- Page Banner -->
+    <section class="page-banner fade-in" style="background: linear-gradient(rgba(11,29,58,0.8), rgba(11,29,58,0.8)), url('images/ministry-banner.jpg') no-repeat center center/cover;">
+        <h2 class="fade-in">Our Ministries</h2>
+    </section>
+
+    <!-- Ministry Content -->
+    <section class="ministries fade-in">
+        <div class="container">
+            <h3>Departments & Areas of Service</h3>
+            <p class="intro">
+                Baroque Ministry is made up of dedicated departments working together to serve the Lord and uplift others through various gifts and talents.
+            </p>
+
+           <!-- 🎵 Music Ministry Card -->
+<div class="ministry-card">
+  <div class="card-image" style="background-image: url('images/music.jpg');"></div>
+  <div class="card-content">
+    <h3>Music Ministry</h3>
+    <p>Spreading the gospel through songs of praise and worship.</p>
+    <button class="learn-more-btn" onclick="openModal('music')">Learn More</button>
+  </div>
+</div>
+
+<!-- Modal for Music Ministry -->
+<div id="music" class="ministry-modal">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeModal('music')">&times;</span>
+    <h2>Music Ministry</h2>
+    <p>
+      The Music Ministry is the heartbeat of our worship experience. 
+      It uplifts souls through songs of praise and thanksgiving, 
+      inspiring unity and reverence in the presence of God. 
+      Members use their talents to lead the congregation in true worship and spiritual connection.
+    </p>
+  </div>
+</div>
+
+               <!-- 🌍 Evangelism Ministry Card -->
+<div class="ministry-card">
+  <div class="card-image" style="background-image: url('images/evangelism.jpg');"></div>
+  <div class="card-content">
+    <h3>Evangelism Ministry</h3>
+    <p>Reaching out to the world with the message of hope and salvation.</p>
+    <button class="learn-more-btn" onclick="openModal('evangelism')">Learn More</button>
+  </div>
+</div>
+
+<!-- Modal for Evangelism Ministry -->
+<div id="evangelism" class="ministry-modal">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeModal('evangelism')">&times;</span>
+    <h2>Evangelism Ministry</h2>
+    <p>
+      The Evangelism Ministry focuses on sharing the gospel through outreach, 
+      Bible studies, and community service. Its mission is to bring souls to Christ 
+      and spread the light of God’s Word to all nations. 
+      Members are trained to witness, teach, and guide others toward faith in Jesus.
+    </p>
+  </div>
+</div>
+
+               <!-- ❤️ Welfare Ministry Card -->
+<div class="ministry-card">
+  <div class="card-image" style="background-image: url('images/welfare.jpg');"></div>
+  <div class="card-content">
+    <h3>Welfare Ministry</h3>
+    <p>Extending love and support to those in need within and beyond the church.</p>
+    <button class="learn-more-btn" onclick="openModal('welfare')">Learn More</button>
+  </div>
+</div>
+
+<!-- Modal for Welfare Ministry -->
+<div id="welfare" class="ministry-modal">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeModal('welfare')">&times;</span>
+    <h2>Welfare Ministry</h2>
+    <p>
+      The Welfare Ministry embodies compassion and service. 
+      It ensures the physical and emotional well-being of members 
+      by providing assistance, visiting the sick, and supporting those facing challenges. 
+      Through acts of kindness, it reflects the love of Christ in practical ways.
+    </p>
+  </div>
+</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+    <div class="footer-content">
+        <div class="footer-logo">
+            <img src="images/logo.png" alt="Baroque Ministry Logo">
+            <h3>Baroque Ministry</h3>
+            <p class="footer-motto">Proclaiming Hope, Preparing Hearts For The Second Advent</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="ministry.html">Ministry</a></li>
+                <li><a href="contacts.html">Contacts</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-contact">
+            <h4>Contact Us</h4>
+            <p>📍 Nairobi, Kenya</p>
+            <p>📞 +254 704 044 219</p>
+            <p>✉️ baroqueministry@gmail.com</p>
+        </div>
+         <div class="footer-verse">
+            <p>
+                Psalms 95:1
+            </p>
+            <p>
+                O come, let us sing unto the Lord: let us make a joyful noise to the rock of our salvation.
+            </p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 Baroque Ministry. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+
+<!-- Scroll to Top Button -->
+<button id="scrollTopBtn" title="Go to top">↑</button>
+
+
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events | Baroque Ministry</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+    <nav class="navbar">
+        <div class="logo-section">
+            <img src="images/logo.png" alt="Baroque Ministry Logo">
+            <div class="logo-text">
+                <h1>Baroque Ministry</h1>
+                <p class="motto">Proclaiming Hope, Preparing Hearts For The Second Advent</p>
+            </div>
+        </div>
+         <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="events.html"class="active">Events</a></li>
+    <li><a href="ministry.html">Ministry</a></li>
+    <li><a href="contacts.html">Contacts</a></li>
+
+</ul>
+
+<!-- Hamburger menu for mobile -->
+<div class="menu-toggle" id="menu-toggle">
+    ☰
+</div>
+    </nav>
+</header>
+       
+
+
+    <!-- Page Banner -->
+    <section class="page-banner" style="background: linear-gradient(rgba(11,29,58,0.8), rgba(11,29,58,0.8)), url('images/events-banner.jpg') no-repeat center center/cover;">
+        <h2>Our Events</h2>
+    </section>
+
+    <!-- Upcoming Events -->
+    <section class="events-section fade-in">
+        <div class="container">
+            <h3>Upcoming Events</h3>
+            <div class="events-grid">
+                <div class="event-card">
+                    <img src="images/event1.jpg" alt="Event 1">
+                    <div class="event-info">
+                        <h4>EXTERNAL MISSION-Rumuruti Laikipia County</h4>
+                        <p class="date">December 19, 2025</p>
+                        <p>Join us as we reach out to our community through music, service, and prayer — sharing Christ’s love in action.</p>
+                    </div>
+                </div>
+                <div class="event-card">
+                    <img src="images/event2.jpg" alt="Event 2">
+                    <div class="event-info">
+                        <h4>Symphony of Praise-CONCERT</h4>
+                        <p class="date">November 9, 2025</p>
+                        <p>A spirit-filled musical event featuring youth choirs and testimonies — lifting hearts in praise and worship.</p>
+                    </div>
+                </div>
+
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Past Events -->
+    <section class="events-section past-events fade-in">
+
+        
+
+        <div class="container">
+            <h3>Past Events</h3>
+            <div class="events-grid">
+                <div class="event-card">
+                    <img src="images/event3.jpg" alt="Event 3">
+                    <div class="event-info">
+                        <h4>Mission Camp 2024</h4>
+                        <p class="date">August 3–6, 2024</p>
+                        <p>Our annual mission camp focused on prayer, teamwork, and outreach — strengthening our bond in Christ.</p>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <img src="images/event5.jpg" alt="Event 5">
+                    <div class="event-info">
+                        <h4>Music Sabbath</h4>
+                        <p class="date">November 1, 2025</p>
+                        <p>A day of powerful worship through song, as Baroque Ministry shared messages of hope and faith.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+    <div class="footer-content">
+        <div class="footer-logo">
+            <img src="images/logo.png" alt="Baroque Ministry Logo">
+            <h3>Baroque Ministry</h3>
+            <p class="footer-motto">Proclaiming Hope, Preparing Hearts For The Second Advent</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="ministry.html">Ministry</a></li>
+                <li><a href="contacts.html">Contacts</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-contact">
+            <h4>Contact Us</h4>
+            <p>📍 Nairobi, Kenya</p>
+            <p>📞 +254 704 044 219</p>
+            <p>✉️ baroqueministry@gmail.com</p>
+        </div>
+         <div class="footer-verse">
+            <p>
+                Psalms 95:1
+            </p>
+            <p>
+                O come, let us sing unto the Lord: let us make a joyful noise to the rock of our salvation.
+            </p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 Baroque Ministry. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+
+<!-- Scroll to Top Button -->
+<button id="scrollTopBtn" title="Go to top">↑</button>
+
+<script>
+const toggle = document.getElementById("menu-toggle");
+const links = document.querySelector(".nav-links");
+
+toggle.addEventListener("click", () => {
+    links.classList.toggle("active");
+});
+</script>
+
+
+
+</body>
+</html>
